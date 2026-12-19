@@ -8,7 +8,7 @@
 
 namespace ui {
 
-/// Catppuccin Mocha palette matching the GPUI sample project.
+/// Catppuccin Mocha color palette.
 namespace colors {
 inline constexpr std::uint32_t kBackground      = 0x1e1e2e;
 inline constexpr std::uint32_t kTextPrimary     = 0xcdd6f4;

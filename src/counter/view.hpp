@@ -35,7 +35,7 @@ private:
     static LRESULT CALLBACK window_proc(HWND hwnd, UINT msg, WPARAM wparam, LPARAM lparam);
     LRESULT handle_message(UINT msg, WPARAM wparam, LPARAM lparam);
 
-    // Domain actions (mirroring GPUI's on_increment / on_decrement / on_reset)
+    // Domain actions
     void on_increment();
     void on_decrement();
     void on_reset();
